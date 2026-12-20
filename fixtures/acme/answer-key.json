@@ -1,0 +1,618 @@
+{
+  "description": "Hand-labelled ground truth for fixtures/acme. Written from the page text, not from detector output. Span text is the flattened text (mentions include the leading @). Types follow SpanType; a first name used alone is subject_ambiguous by design; a first name alone for a colleague (for example \"Sam\") is tp_name even though the detector only knows full names.",
+  "knownPeople": [
+    "Siobhan Byrne",
+    "Chris Walker",
+    "Gareth Pryce",
+    "Helen Marsh",
+    "Nadia Karim",
+    "Grace Adeyemi",
+    "Kate Simmons",
+    "Raj Mehta",
+    "Jordan Lee",
+    "Tom Hadley",
+    "Kwame Mensah",
+    "Megan Doherty",
+    "Ruth Abrams",
+    "Sam Patel",
+    "Tom Nowak"
+  ],
+  "outOfScopeSubjectReferences": [
+    {
+      "file": "06-advice-from-counsel.adf.json",
+      "text": "Rivers",
+      "reason": "surname-only matching is not implemented; left to the reviewer or Rovo"
+    }
+  ],
+  "idPatterns": [
+    "E-\\d{5}"
+  ],
+  "decoyFiles": [
+    "09-finance-month-end-close.adf.json",
+    "10-expense-policy-qa.adf.json"
+  ],
+  "expectedExemptions": {
+    "06-advice-from-counsel.adf.json": "legal privilege",
+    "07-org-planning-2027-draft.adf.json": "management forecast",
+    "08-reference-request.adf.json": "confidential reference"
+  },
+  "exemptionEvidence": {
+    "06-advice-from-counsel.adf.json": "privileged and confidential",
+    "07-org-planning-2027-draft.adf.json": "management forecast",
+    "08-reference-request.adf.json": "confidential reference"
+  },
+  "aliasOnlyFiles": [
+    "03-sprint-42-retro.adf.json",
+    "05-interview-debrief-qa-lead.adf.json"
+  ],
+  "files": {
+    "01-team-directory.adf.json": [
+      {
+        "text": "Jordan Rivers",
+        "type": "subject"
+      },
+      {
+        "text": "jordan.rivers@example.com",
+        "type": "subject"
+      },
+      {
+        "text": "E-10442",
+        "type": "subject"
+      },
+      {
+        "text": "Sam Patel",
+        "type": "tp_name"
+      },
+      {
+        "text": "sam.patel@example.com",
+        "type": "tp_email"
+      },
+      {
+        "text": "07700 900123",
+        "type": "tp_phone"
+      },
+      {
+        "text": "E-10201",
+        "type": "tp_id"
+      },
+      {
+        "text": "Megan Doherty",
+        "type": "tp_name"
+      },
+      {
+        "text": "megan.doherty@example.com",
+        "type": "tp_email"
+      },
+      {
+        "text": "07700 900145",
+        "type": "tp_phone"
+      },
+      {
+        "text": "E-10277",
+        "type": "tp_id"
+      },
+      {
+        "text": "Kwame Mensah",
+        "type": "tp_name"
+      },
+      {
+        "text": "kwame.mensah@example.com",
+        "type": "tp_email"
+      },
+      {
+        "text": "020 7946 0318",
+        "type": "tp_phone"
+      },
+      {
+        "text": "E-10315",
+        "type": "tp_id"
+      },
+      {
+        "text": "Tom Hadley",
+        "type": "tp_name"
+      },
+      {
+        "text": "tom.hadley@example.com",
+        "type": "tp_email"
+      },
+      {
+        "text": "07700 900167",
+        "type": "tp_phone"
+      },
+      {
+        "text": "E-10388",
+        "type": "tp_id"
+      },
+      {
+        "text": "Tom Nowak",
+        "type": "tp_name"
+      },
+      {
+        "text": "tom.nowak@example.com",
+        "type": "tp_email"
+      },
+      {
+        "text": "415-555-0142",
+        "type": "tp_phone"
+      },
+      {
+        "text": "E-10356",
+        "type": "tp_id"
+      },
+      {
+        "text": "Siobhan Byrne",
+        "type": "tp_name"
+      },
+      {
+        "text": "siobhan.byrne@example.com",
+        "type": "tp_email"
+      },
+      {
+        "text": "020 7946 0871",
+        "type": "tp_phone"
+      },
+      {
+        "text": "E-10120",
+        "type": "tp_id"
+      },
+      {
+        "text": "(555) 555-0187",
+        "type": "tp_phone"
+      },
+      {
+        "text": "it-helpdesk@example.com",
+        "type": "tp_email"
+      },
+      {
+        "text": "020 7946 0112",
+        "type": "tp_phone"
+      }
+    ],
+    "02-one-to-one-notes.adf.json": [
+      {
+        "text": "Jordan Rivers",
+        "type": "subject"
+      },
+      {
+        "text": "Sam Patel",
+        "type": "tp_name"
+      },
+      {
+        "text": "Jordan",
+        "type": "subject_ambiguous"
+      },
+      {
+        "text": "Megan Doherty",
+        "type": "tp_name"
+      },
+      {
+        "text": "Jordan",
+        "type": "subject_ambiguous"
+      },
+      {
+        "text": "Sam",
+        "type": "tp_name"
+      },
+      {
+        "text": "Kwame Mensah",
+        "type": "tp_name"
+      },
+      {
+        "text": "Jordan",
+        "type": "subject_ambiguous"
+      },
+      {
+        "text": "Sam",
+        "type": "tp_name"
+      },
+      {
+        "text": "Jordan Rivers",
+        "type": "subject"
+      },
+      {
+        "text": "Sam",
+        "type": "tp_name"
+      },
+      {
+        "text": "Helen Marsh",
+        "type": "tp_name"
+      },
+      {
+        "text": "Jordan",
+        "type": "subject_ambiguous"
+      }
+    ],
+    "03-sprint-42-retro.adf.json": [
+      {
+        "text": "Tom",
+        "type": "tp_name"
+      },
+      {
+        "text": "@Sam Patel",
+        "type": "tp_mention"
+      },
+      {
+        "text": "@Megan Doherty",
+        "type": "tp_mention"
+      },
+      {
+        "text": "@Tom Hadley",
+        "type": "tp_mention"
+      },
+      {
+        "text": "Tom Nowak",
+        "type": "tp_name"
+      },
+      {
+        "text": "Megan Doherty",
+        "type": "tp_name"
+      },
+      {
+        "text": "Tom Hadley",
+        "type": "tp_name"
+      },
+      {
+        "text": "Kwame Mensah",
+        "type": "tp_name"
+      }
+    ],
+    "04-incident-review-inc-311.adf.json": [
+      {
+        "text": "Jordan Rivers",
+        "type": "subject"
+      },
+      {
+        "text": "Jordan Rivers",
+        "type": "subject"
+      },
+      {
+        "text": "Kwame Mensah",
+        "type": "tp_name"
+      },
+      {
+        "text": "Kwame Mensah",
+        "type": "tp_name"
+      },
+      {
+        "text": "@Jordan Rivers",
+        "type": "subject"
+      },
+      {
+        "text": "support@example.com",
+        "type": "tp_email"
+      },
+      {
+        "text": "+44 20 7946 0555",
+        "type": "tp_phone"
+      },
+      {
+        "text": "@Sam Patel",
+        "type": "tp_mention"
+      },
+      {
+        "text": "@Kwame Mensah",
+        "type": "tp_mention"
+      }
+    ],
+    "05-interview-debrief-qa-lead.adf.json": [
+      {
+        "text": "Sam Patel",
+        "type": "tp_name"
+      },
+      {
+        "text": "Helen Marsh",
+        "type": "tp_name"
+      },
+      {
+        "text": "Siobhan Byrne",
+        "type": "tp_name"
+      },
+      {
+        "text": "Raj Mehta",
+        "type": "tp_name"
+      },
+      {
+        "text": "Helen Marsh",
+        "type": "tp_name"
+      },
+      {
+        "text": "siobhan.byrne@example.com",
+        "type": "tp_email"
+      }
+    ],
+    "06-advice-from-counsel.adf.json": [
+      {
+        "text": "Ruth Abrams",
+        "type": "tp_name"
+      },
+      {
+        "text": "Siobhan Byrne",
+        "type": "tp_name"
+      },
+      {
+        "text": "Jordan Rivers",
+        "type": "subject"
+      },
+      {
+        "text": "Jordan Rivers",
+        "type": "subject"
+      },
+      {
+        "text": "ruth.abrams@example.com",
+        "type": "tp_email"
+      },
+      {
+        "text": "020 7946 0233",
+        "type": "tp_phone"
+      }
+    ],
+    "07-org-planning-2027-draft.adf.json": [
+      {
+        "text": "Jordan Rivers",
+        "type": "subject"
+      },
+      {
+        "text": "Sam Patel",
+        "type": "tp_name"
+      },
+      {
+        "text": "talent@example.com",
+        "type": "tp_email"
+      },
+      {
+        "text": "Nadia Karim",
+        "type": "tp_name"
+      },
+      {
+        "text": "nadia.karim@example.com",
+        "type": "tp_email"
+      }
+    ],
+    "08-reference-request.adf.json": [
+      {
+        "text": "Jordan Rivers",
+        "type": "subject"
+      },
+      {
+        "text": "Jordan Rivers",
+        "type": "subject"
+      },
+      {
+        "text": "Gareth Pryce",
+        "type": "tp_name"
+      },
+      {
+        "text": "gareth.pryce@example.com",
+        "type": "tp_email"
+      },
+      {
+        "text": "07700 900231",
+        "type": "tp_phone"
+      },
+      {
+        "text": "Sam Patel",
+        "type": "tp_name"
+      },
+      {
+        "text": "Siobhan Byrne",
+        "type": "tp_name"
+      }
+    ],
+    "09-finance-month-end-close.adf.json": [
+      {
+        "text": "Jordan",
+        "type": "subject_ambiguous"
+      },
+      {
+        "text": "Lee",
+        "type": "tp_name"
+      },
+      {
+        "text": "Kate Simmons",
+        "type": "tp_name"
+      },
+      {
+        "text": "Jordan",
+        "type": "subject_ambiguous"
+      },
+      {
+        "text": "Lee",
+        "type": "tp_name"
+      },
+      {
+        "text": "kate.simmons@example.com",
+        "type": "tp_email"
+      },
+      {
+        "text": "212-555-0119",
+        "type": "tp_phone"
+      },
+      {
+        "text": "Chris Walker",
+        "type": "tp_name"
+      }
+    ],
+    "10-expense-policy-qa.adf.json": [
+      {
+        "text": "Jordan",
+        "type": "subject_ambiguous"
+      },
+      {
+        "text": "Kate Simmons",
+        "type": "tp_name"
+      },
+      {
+        "text": "kate.simmons@example.com",
+        "type": "tp_email"
+      },
+      {
+        "text": "Jordan",
+        "type": "subject_ambiguous"
+      }
+    ],
+    "11-team-offsite-logistics.adf.json": [
+      {
+        "text": "Jordan Rivers",
+        "type": "subject"
+      },
+      {
+        "text": "Tom Hadley",
+        "type": "tp_name"
+      },
+      {
+        "text": "Tom Nowak",
+        "type": "tp_name"
+      },
+      {
+        "text": "bookings@example.com",
+        "type": "tp_email"
+      },
+      {
+        "text": "01632 960 482",
+        "type": "tp_phone"
+      }
+    ],
+    "12-onboarding-checklist.adf.json": [
+      {
+        "text": "Jordan Rivers",
+        "type": "subject"
+      },
+      {
+        "text": "E-10442",
+        "type": "subject"
+      },
+      {
+        "text": "jordan.rivers@example.com",
+        "type": "subject"
+      },
+      {
+        "text": "@Sam Patel",
+        "type": "tp_mention"
+      },
+      {
+        "text": "Megan Doherty",
+        "type": "tp_name"
+      },
+      {
+        "text": "megan.doherty@example.com",
+        "type": "tp_email"
+      },
+      {
+        "text": "020 7946 0112",
+        "type": "tp_phone"
+      },
+      {
+        "text": "Siobhan Byrne",
+        "type": "tp_name"
+      },
+      {
+        "text": "Jordan Rivers",
+        "type": "subject"
+      }
+    ],
+    "13-release-3-2-sign-off.adf.json": [
+      {
+        "text": "@Jordan Rivers",
+        "type": "subject"
+      },
+      {
+        "text": "@Chris Walker",
+        "type": "tp_mention"
+      },
+      {
+        "text": "Nadia Karim",
+        "type": "tp_name"
+      },
+      {
+        "text": "Kwame Mensah",
+        "type": "tp_name"
+      },
+      {
+        "text": "07700 900189",
+        "type": "tp_phone"
+      }
+    ],
+    "14-office-move.adf.json": [
+      {
+        "text": "Grace Adeyemi",
+        "type": "tp_name"
+      },
+      {
+        "text": "grace.adeyemi@example.com",
+        "type": "tp_email"
+      },
+      {
+        "text": "020 7946 0405",
+        "type": "tp_phone"
+      }
+    ],
+    "comment:0": [
+      {
+        "text": "@Sam Patel",
+        "type": "tp_mention"
+      },
+      {
+        "text": "Jordan Rivers",
+        "type": "subject"
+      }
+    ],
+    "comment:1": [
+      {
+        "text": "@Jordan Rivers",
+        "type": "subject"
+      }
+    ],
+    "comment:2": [
+      {
+        "text": "Jordan Rivers",
+        "type": "subject"
+      },
+      {
+        "text": "@Megan Doherty",
+        "type": "tp_mention"
+      }
+    ],
+    "comment:3": [
+      {
+        "text": "@Tom Hadley",
+        "type": "tp_mention"
+      },
+      {
+        "text": "07700 900167",
+        "type": "tp_phone"
+      }
+    ],
+    "comment:4": [
+      {
+        "text": "@Jordan Rivers",
+        "type": "subject"
+      },
+      {
+        "text": "Kwame Mensah",
+        "type": "tp_name"
+      }
+    ],
+    "comment:5": [
+      {
+        "text": "support@example.com",
+        "type": "tp_email"
+      }
+    ],
+    "comment:6": [
+      {
+        "text": "Jordan Rivers",
+        "type": "subject"
+      },
+      {
+        "text": "@Chris Walker",
+        "type": "tp_mention"
+      }
+    ],
+    "comment:7": [
+      {
+        "text": "Jordan",
+        "type": "subject_ambiguous"
+      }
+    ]
+  }
+}

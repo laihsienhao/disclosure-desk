@@ -1,0 +1,359 @@
+modules:
+  # The Desk: full-page Custom UI inside Confluence's navigation (the supported, non-deprecated module).
+  confluence:globalPage:
+    - key: disclosure-desk
+      resource: desk
+      resolver:
+        function: resolver
+      title: Disclosure Desk
+      route: disclosure-desk
+  # Settings: UI Kit, admin only. Its own resolver function, separate from the Desk's.
+  confluence:globalSettings:
+    - key: disclosure-desk-settings
+      resource: settings-ui
+      render: native
+      resolver:
+        function: settings-resolver
+      title: Disclosure Desk
+  # Hold: content events for every held page, blog post and comment.
+  trigger:
+    - key: dd-content-events
+      function: content-events
+      events:
+        - avi:confluence:updated:page
+        - avi:confluence:trashed:page
+        - avi:confluence:deleted:page
+        - avi:confluence:updated:blogpost
+        - avi:confluence:trashed:blogpost
+        - avi:confluence:deleted:blogpost
+        - avi:confluence:updated:comment
+        - avi:confluence:deleted:comment
+  # Retention: once a day, delete closed cases past the retention period, finish interrupted
+  # deletions, and check held content asApp (src/triggers/retention.ts). Bounded work, never throws.
+  scheduledTrigger:
+    - key: dd-retention-daily
+      function: retention
+      interval: day
+  # Rovo: the Disclosure Assistant. Every action is a GET that reads or stores a PENDING
+  # proposal; only a reviewer applies anything, in the Desk. Handlers are in src/actions (guardedAction).
+  rovo:agent:
+    - key: disclosure-assistant
+      name: Disclosure Assistant
+      description: Suggests aliases, results about someone else, exemptions and a cover letter for a Disclosure Desk subject access request. A reviewer accepts or rejects every suggestion.
+      prompt: resource:rovo-prompt;prompt.md
+      conversationStarters:
+        - Widen the search
+        - Check ambiguous hits
+        - Suggest exemptions
+        - Draft the cover letter
+      actions:
+        - get-case-brief
+        - list-ambiguous-hits
+        - list-items-for-exemption-review
+        - list-subject-context
+        - propose-alias
+        - propose-not-subject
+        - propose-exemption
+        - draft-cover-letter
+        - save-cover-letter-draft
+  # MCP: three metadata-only GET tools for an external AI assistant. They return case ids, regime,
+  # status, dates and counts, never names, titles, spaces or text (src/mcp/tools.ts, leak-tested).
+  rovo:mcp:
+    - key: disclosure-desk-mcp
+      name: Disclosure Desk
+      tools:
+        - list-cases
+        - get-case-status
+        - get-search-log-summary
+  action:
+    - key: get-case-brief
+      name: Get case brief
+      function: act-case-brief
+      actionVerb: GET
+      description: Returns the summary of one Disclosure Desk case (status, deadline, subject names and aliases, item counts, allowed exemption types). Call this first.
+      inputs:
+        caseId:
+          title: Case ID
+          type: string
+          required: true
+          description: The Disclosure Desk case ID, as given in the user's message.
+    - key: list-ambiguous-hits
+      name: List ambiguous hits
+      function: act-ambiguous-hits
+      actionVerb: GET
+      description: Lists up to 10 items per page that name only the subject's first name, each with about 300 characters of context around each mention. Paged; follow nextPage.
+      inputs:
+        caseId:
+          title: Case ID
+          type: string
+          required: true
+          description: The Disclosure Desk case ID.
+        page:
+          title: Page
+          type: number
+          required: false
+          description: Page number, starting at 1. Defaults to 1.
+        from:
+          title: Resume from
+          type: number
+          required: false
+          description: Only after a partial result. The resume.from value it returned, to finish that page. Defaults to 0.
+    - key: list-items-for-exemption-review
+      name: List items for exemption review
+      function: act-exemption-review
+      actionVerb: GET
+      description: Lists up to 5 items per page that are not yet withheld, each with its request-time text truncated to 2,000 characters, for exemption review. Paged; follow nextPage.
+      inputs:
+        caseId:
+          title: Case ID
+          type: string
+          required: true
+          description: The Disclosure Desk case ID.
+        page:
+          title: Page
+          type: number
+          required: false
+          description: Page number, starting at 1. Defaults to 1.
+        from:
+          title: Resume from
+          type: number
+          required: false
+          description: Only after a partial result. The resume.from value it returned, to finish that page. Defaults to 0.
+    - key: list-subject-context
+      name: List subject context
+      function: act-subject-context
+      actionVerb: GET
+      description: Lists up to 10 items per page that name the subject, each with about 400 characters of context around each place the subject is named. Use it to find aliases. Paged; follow nextPage.
+      inputs:
+        caseId:
+          title: Case ID
+          type: string
+          required: true
+          description: The Disclosure Desk case ID.
+        page:
+          title: Page
+          type: number
+          required: false
+          description: Page number, starting at 1. Defaults to 1.
+        from:
+          title: Resume from
+          type: number
+          required: false
+          description: Only after a partial result. The resume.from value it returned, to finish that page. Defaults to 0.
+    - key: propose-alias
+      name: Propose alias
+      function: act-propose-alias
+      actionVerb: GET
+      description: Stores a pending suggestion that the content uses another name for the subject (initials, nickname or role title). The reviewer accepts or rejects it.
+      inputs:
+        caseId:
+          title: Case ID
+          type: string
+          required: true
+          description: The Disclosure Desk case ID.
+        alias:
+          title: Alias
+          type: string
+          required: true
+          description: The bare alias as colleagues write it in prose, for example initials or a role title. No dates, numbers, brackets or directory notes; at most 5 words and 60 characters.
+        rationale:
+          title: Rationale
+          type: string
+          required: true
+          description: The item title and the exact passage showing the alias refers to the subject. At most 1,000 characters.
+    - key: propose-not-subject
+      name: Propose not about the subject
+      function: act-not-subject
+      actionVerb: GET
+      description: Stores a pending suggestion that an item is not about the subject (for example a different person with the same first name), with an exact quote as evidence.
+      inputs:
+        caseId:
+          title: Case ID
+          type: string
+          required: true
+          description: The Disclosure Desk case ID.
+        itemId:
+          title: Item ID
+          type: string
+          required: true
+          description: The itemId returned by a list action.
+        quote:
+          title: Quote
+          type: string
+          required: true
+          description: Exact words copied from the item's text that show it is not the subject. 3 to 500 characters.
+        rationale:
+          title: Rationale
+          type: string
+          required: true
+          description: One sentence explaining why. At most 1,000 characters.
+    - key: propose-exemption
+      name: Propose exemption
+      function: act-propose-exemption
+      actionVerb: GET
+      description: Stores a pending suggestion to withhold an item under one listed exemption type, with an exact quote as evidence.
+      inputs:
+        caseId:
+          title: Case ID
+          type: string
+          required: true
+          description: The Disclosure Desk case ID.
+        itemId:
+          title: Item ID
+          type: string
+          required: true
+          description: The itemId returned by a list action.
+        exemptionType:
+          title: Exemption type
+          type: string
+          required: true
+          description: One of legal privilege, management forecast, negotiations, confidential reference.
+        quote:
+          title: Quote
+          type: string
+          required: true
+          description: Exact words copied from the item's text that support the exemption. 3 to 500 characters.
+        rationale:
+          title: Rationale
+          type: string
+          required: true
+          description: One sentence explaining why the exemption type applies. At most 1,000 characters.
+    - key: draft-cover-letter
+      name: Draft cover letter
+      function: act-draft-letter
+      actionVerb: GET
+      description: Returns the case facts and the Art. 15(1)(a)-(h) checklist for writing the cover letter to the requester.
+      inputs:
+        caseId:
+          title: Case ID
+          type: string
+          required: true
+          description: The Disclosure Desk case ID.
+    - key: save-cover-letter-draft
+      name: Save cover letter draft
+      function: act-save-letter
+      actionVerb: GET
+      description: Stores the cover letter text as a pending suggestion. The reviewer accepts it to make it the pack's cover letter.
+      inputs:
+        caseId:
+          title: Case ID
+          type: string
+          required: true
+          description: The Disclosure Desk case ID.
+        text:
+          title: Letter text
+          type: string
+          required: true
+          description: The full cover letter text, with placeholders in square brackets for unknown facts. At most 20,000 characters.
+    - key: list-cases
+      name: List cases
+      function: mcp-list-cases
+      actionVerb: GET
+      description: Lists Disclosure Desk subject access cases with regime, status, due date, days left, item counts by decision and hold-alert count. Metadata only, no names or text.
+    - key: get-case-status
+      name: Get case status
+      function: mcp-case-status
+      actionVerb: GET
+      description: Returns the regime, status, dates, days left, item counts by decision and hold-alert count of one case. Metadata only, no names or text.
+      inputs:
+        caseId:
+          title: Case ID
+          type: string
+          required: true
+          description: The Disclosure Desk case ID, as returned by list-cases.
+    - key: get-search-log-summary
+      name: Get search log summary
+      function: mcp-search-log
+      actionVerb: GET
+      description: Returns counts for one case's searches (runs, last run time, queries, hits, spaces searched and not visible). Counts only, no queries or space names.
+      inputs:
+        caseId:
+          title: Case ID
+          type: string
+          required: true
+          description: The Disclosure Desk case ID, as returned by list-cases.
+  function:
+    - key: resolver
+      handler: resolvers/index.handler
+    - key: settings-resolver
+      handler: resolvers/settings.handler
+    - key: content-events
+      handler: triggers/contentEvents.handler
+    - key: retention
+      handler: triggers/retentionHandler.handler
+    - key: act-case-brief
+      handler: actions/index.getCaseBrief
+    - key: act-ambiguous-hits
+      handler: actions/index.listAmbiguousHits
+    - key: act-exemption-review
+      handler: actions/index.listItemsForExemptionReview
+    - key: act-subject-context
+      handler: actions/index.listSubjectContext
+    - key: act-propose-alias
+      handler: actions/index.proposeAlias
+    - key: act-not-subject
+      handler: actions/index.proposeNotSubject
+    - key: act-propose-exemption
+      handler: actions/index.proposeExemption
+    - key: act-draft-letter
+      handler: actions/index.draftCoverLetter
+    - key: act-save-letter
+      handler: actions/index.saveCoverLetterDraft
+    - key: mcp-list-cases
+      handler: mcp/index.listCases
+    - key: mcp-case-status
+      handler: mcp/index.getCaseStatus
+    - key: mcp-search-log
+      handler: mcp/index.getSearchLogSummary
+resources:
+  # The Disclosure Assistant's prompt (rovo:agent `prompt: resource:rovo-prompt;prompt.md`).
+  - key: rovo-prompt
+    path: src/rovo
+  - key: settings-ui
+    path: src/frontend/settings.tsx
+  # Built by `npm run build:desk` (app/static/desk, Vite). The build output is not committed.
+  - key: desk
+    path: static/desk/build
+permissions:
+  scopes:
+    # Content reads (asUser in resolvers; asApp only in the trigger and the all-spaces coverage list)
+    - read:page:confluence
+    - read:blogpost:confluence
+    - read:comment:confluence
+    - read:space:confluence
+    - read:content-details:confluence
+    - search:confluence
+    # Case-team guard: /wiki/rest/api/user/memberof
+    - read:confluence-user
+    - read:user:confluence
+    - read:group:confluence
+    - read:confluence-groups
+    # Pack page: create/update, restrict and read back, delete + purge on a failed restriction
+    - write:page:confluence
+    - read:content.restriction:confluence
+    - write:content.restriction:confluence
+    - delete:page:confluence
+    # forge lint requires these for content triggers.
+    - read:confluence-content.summary
+    - write:confluence-content
+    # Sample loader: footer comments on the sample pages, created asApp
+    - write:comment:confluence
+    # Case store (KVS)
+    - storage:app
+  content:
+    styles:
+      # Atlaskit injects its component styles at runtime.
+      - unsafe-inline
+app:
+  rovo:
+    tag: dsar
+    description: "Run GDPR subject access requests: deadlines, search log and case status."
+    keywords:
+      - dsar
+      - gdpr
+      - privacy
+  runtime:
+    name: nodejs24.x
+    memoryMB: 512
+    architecture: arm64
+  id: ari:cloud:ecosystem::app/63fc4eea-954f-4490-b637-45fb64dc6a2b

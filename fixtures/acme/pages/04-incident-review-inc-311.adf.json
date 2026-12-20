@@ -1,0 +1,211 @@
+{
+  "type": "doc",
+  "version": 1,
+  "content": [
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 1
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Incident review INC-311: payments gateway certificate expiry"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "text": "Severity 2. Duration 47 minutes. Customer impact: card payments failed for UK users."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 2
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Timeline (UTC)"
+        }
+      ]
+    },
+    {
+      "type": "bulletList",
+      "content": [
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "02:10 Alert fired. On call: "
+                },
+                {
+                  "type": "text",
+                  "text": "Jordan Rivers"
+                },
+                {
+                  "type": "text",
+                  "text": "."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "02:18 "
+                },
+                {
+                  "type": "text",
+                  "text": "Jordan Rivers"
+                },
+                {
+                  "type": "text",
+                  "text": " acknowledged and paged "
+                },
+                {
+                  "type": "text",
+                  "text": "Kwame Mensah"
+                },
+                {
+                  "type": "text",
+                  "text": "."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "02:41 "
+                },
+                {
+                  "type": "text",
+                  "text": "Kwame Mensah"
+                },
+                {
+                  "type": "text",
+                  "text": " rotated the certificate; error rate fell to zero."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "02:57 Incident closed by "
+                },
+                {
+                  "type": "mention",
+                  "attrs": {
+                    "id": "712020:a1b2c3d4-0001-4000-8000-000000000001",
+                    "text": "@Jordan Rivers"
+                  }
+                },
+                {
+                  "type": "text",
+                  "text": "."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 2
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Contributing factors"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "text": "No expiry monitoring on the gateway certificate. Vendor support: "
+        },
+        {
+          "type": "text",
+          "text": "support@example.com"
+        },
+        {
+          "type": "text",
+          "text": " or "
+        },
+        {
+          "type": "text",
+          "text": "+44 20 7946 0555"
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "text": "Review attendees: "
+        },
+        {
+          "type": "mention",
+          "attrs": {
+            "id": "712020:a1b2c3d4-0002-4000-8000-000000000002",
+            "text": "@Sam Patel"
+          }
+        },
+        {
+          "type": "text",
+          "text": " and "
+        },
+        {
+          "type": "mention",
+          "attrs": {
+            "id": "712020:a1b2c3d4-0004-4000-8000-000000000004",
+            "text": "@Kwame Mensah"
+          }
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ]
+    }
+  ]
+}

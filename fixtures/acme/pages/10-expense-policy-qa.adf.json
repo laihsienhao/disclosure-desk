@@ -1,0 +1,77 @@
+{
+  "type": "doc",
+  "version": 1,
+  "content": [
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 1
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Expense policy Q&A"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "text": "Q: Who approves travel over 500? A: Budget holders only. Ask "
+        },
+        {
+          "type": "text",
+          "text": "Jordan"
+        },
+        {
+          "type": "text",
+          "text": " in Finance if the cost centre is unclear."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "text": "Q: Who do I contact for card issues? A: "
+        },
+        {
+          "type": "text",
+          "text": "Kate Simmons"
+        },
+        {
+          "type": "text",
+          "text": ", "
+        },
+        {
+          "type": "text",
+          "text": "kate.simmons@example.com"
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "text": "Q: Can I claim train tickets for the offsite? A: Yes, with receipts. "
+        },
+        {
+          "type": "text",
+          "text": "Jordan"
+        },
+        {
+          "type": "text",
+          "text": " will process them on Fridays."
+        }
+      ]
+    }
+  ]
+}

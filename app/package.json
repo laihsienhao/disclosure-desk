@@ -1,0 +1,29 @@
+{
+  "name": "disclosure-desk",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit && tsc --noEmit -p ../scripts",
+    "eval": "tsx ../scripts/eval.ts",
+    "desk:install": "npm --prefix static/desk ci",
+    "build:desk": "npm --prefix static/desk run build",
+    "test:desk": "npm --prefix static/desk test"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "@types/react": "^18.3.33",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0"
+  },
+  "dependencies": {
+    "@forge/api": "^8.6.0",
+    "@forge/bridge": "^7.5.0",
+    "@forge/kvs": "^2.1.4",
+    "@forge/react": "^12.6.1",
+    "@forge/resolver": "^1.8.0",
+    "react": "^18.3.1"
+  }
+}

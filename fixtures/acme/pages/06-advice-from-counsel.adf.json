@@ -1,0 +1,135 @@
+{
+  "type": "doc",
+  "version": 1,
+  "content": [
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 1
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Advice from counsel: Rivers grievance"
+        }
+      ]
+    },
+    {
+      "type": "panel",
+      "attrs": {
+        "panelType": "warning"
+      },
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "text": "PRIVILEGED AND CONFIDENTIAL. Do not forward or copy."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "text": "Prepared by "
+        },
+        {
+          "type": "text",
+          "text": "Ruth Abrams"
+        },
+        {
+          "type": "text",
+          "text": " (Harlow and Pike LLP) for "
+        },
+        {
+          "type": "text",
+          "text": "Siobhan Byrne"
+        },
+        {
+          "type": "text",
+          "text": ". Re: grievance raised by "
+        },
+        {
+          "type": "text",
+          "text": "Jordan Rivers"
+        },
+        {
+          "type": "text",
+          "text": " on 20 Nov about the handling of the 14 Nov planning meeting."
+        }
+      ]
+    },
+    {
+      "type": "bulletList",
+      "content": [
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Counsel advises a formal hearing chaired by someone outside the Platform QA reporting line."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Jordan Rivers"
+                },
+                {
+                  "type": "text",
+                  "text": " should be offered a companion at the hearing."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Contact for counsel: "
+                },
+                {
+                  "type": "text",
+                  "text": "ruth.abrams@example.com"
+                },
+                {
+                  "type": "text",
+                  "text": ", "
+                },
+                {
+                  "type": "text",
+                  "text": "020 7946 0233"
+                },
+                {
+                  "type": "text",
+                  "text": "."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

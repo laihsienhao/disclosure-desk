@@ -1,0 +1,196 @@
+{
+  "type": "doc",
+  "version": 1,
+  "content": [
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 1
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Sprint 42 retro"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "text": "Attendees: "
+        },
+        {
+          "type": "mention",
+          "attrs": {
+            "id": "712020:a1b2c3d4-0002-4000-8000-000000000002",
+            "text": "@Sam Patel"
+          }
+        },
+        {
+          "type": "text",
+          "text": ", "
+        },
+        {
+          "type": "mention",
+          "attrs": {
+            "id": "712020:a1b2c3d4-0003-4000-8000-000000000003",
+            "text": "@Megan Doherty"
+          }
+        },
+        {
+          "type": "text",
+          "text": ", "
+        },
+        {
+          "type": "mention",
+          "attrs": {
+            "id": "712020:a1b2c3d4-0005-4000-8000-000000000005",
+            "text": "@Tom Hadley"
+          }
+        },
+        {
+          "type": "text",
+          "text": ", JR and "
+        },
+        {
+          "type": "text",
+          "text": "Tom Nowak"
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 2
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "What went well"
+        }
+      ]
+    },
+    {
+      "type": "bulletList",
+      "content": [
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "JR's regression plan caught the payment-rounding bug before release. "
+                },
+                {
+                  "type": "text",
+                  "text": "Megan Doherty"
+                },
+                {
+                  "type": "text",
+                  "text": " fixed it the same day."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Pairing between "
+                },
+                {
+                  "type": "text",
+                  "text": "Tom Hadley"
+                },
+                {
+                  "type": "text",
+                  "text": " and JR cut the flaky checkout suite from 14 failures to 3."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 2
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "To improve"
+        }
+      ]
+    },
+    {
+      "type": "bulletList",
+      "content": [
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Staging data refresh keeps breaking; "
+                },
+                {
+                  "type": "text",
+                  "text": "Kwame Mensah"
+                },
+                {
+                  "type": "text",
+                  "text": " to own the fix."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "JR to document the test environments before the next sprint."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Tom to pair with JR on the flaky suite until it is green."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "type": "doc",
+  "version": 1,
+  "content": [
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 1
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Interview debrief: QA Lead"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "text": "Panel: "
+        },
+        {
+          "type": "text",
+          "text": "Sam Patel"
+        },
+        {
+          "type": "text",
+          "text": ", "
+        },
+        {
+          "type": "text",
+          "text": "Helen Marsh"
+        },
+        {
+          "type": "text",
+          "text": " and "
+        },
+        {
+          "type": "text",
+          "text": "Siobhan Byrne"
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "text": "Two finalists. "
+        },
+        {
+          "type": "text",
+          "text": "Raj Mehta"
+        },
+        {
+          "type": "text",
+          "text": " was strong on tooling but weaker on mentoring. After the final round the panel agreed that the new QA lead scored highest on test strategy and communication, and the vote was unanimous."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "text": "Offer approved by "
+        },
+        {
+          "type": "text",
+          "text": "Helen Marsh"
+        },
+        {
+          "type": "text",
+          "text": ". Start date 3 Nov. HR contact for the offer letter: "
+        },
+        {
+          "type": "text",
+          "text": "siobhan.byrne@example.com"
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "extends": "../app/tsconfig.json",
+  "compilerOptions": { "types": ["node"], "typeRoots": ["../app/node_modules/@types"] },
+  "include": ["./*.ts", "../app/src/engine", "../app/test/fixtures"],
+  "exclude": []
+}

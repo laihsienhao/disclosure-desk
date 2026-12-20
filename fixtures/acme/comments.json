@@ -1,0 +1,260 @@
+[
+  {
+    "pageFile": "02-one-to-one-notes.adf.json",
+    "adf": {
+      "type": "doc",
+      "version": 1,
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "mention",
+              "attrs": {
+                "id": "712020:a1b2c3d4-0002-4000-8000-000000000002",
+                "text": "@Sam Patel"
+              }
+            },
+            {
+              "type": "text",
+              "text": " will follow up on the 14 Nov point with "
+            },
+            {
+              "type": "text",
+              "text": "Jordan Rivers"
+            },
+            {
+              "type": "text",
+              "text": " this week."
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "pageFile": "02-one-to-one-notes.adf.json",
+    "adf": {
+      "type": "doc",
+      "version": 1,
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "mention",
+              "attrs": {
+                "id": "712020:a1b2c3d4-0001-4000-8000-000000000001",
+                "text": "@Jordan Rivers"
+              }
+            },
+            {
+              "type": "text",
+              "text": " thanks, noted. Happy to talk it through."
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "pageFile": "03-sprint-42-retro.adf.json",
+    "adf": {
+      "type": "doc",
+      "version": 1,
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "text": "Great retro. "
+            },
+            {
+              "type": "text",
+              "text": "Jordan Rivers"
+            },
+            {
+              "type": "text",
+              "text": "'s regression plan was the highlight, and "
+            },
+            {
+              "type": "mention",
+              "attrs": {
+                "id": "712020:a1b2c3d4-0003-4000-8000-000000000003",
+                "text": "@Megan Doherty"
+              }
+            },
+            {
+              "type": "text",
+              "text": " agrees."
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "pageFile": "03-sprint-42-retro.adf.json",
+    "adf": {
+      "type": "doc",
+      "version": 1,
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "text": "Can "
+            },
+            {
+              "type": "mention",
+              "attrs": {
+                "id": "712020:a1b2c3d4-0005-4000-8000-000000000005",
+                "text": "@Tom Hadley"
+              }
+            },
+            {
+              "type": "text",
+              "text": " share the flaky-suite notes? Ring me on "
+            },
+            {
+              "type": "text",
+              "text": "07700 900167"
+            },
+            {
+              "type": "text",
+              "text": "."
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "pageFile": "04-incident-review-inc-311.adf.json",
+    "adf": {
+      "type": "doc",
+      "version": 1,
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "text": "Actions assigned. "
+            },
+            {
+              "type": "mention",
+              "attrs": {
+                "id": "712020:a1b2c3d4-0001-4000-8000-000000000001",
+                "text": "@Jordan Rivers"
+              }
+            },
+            {
+              "type": "text",
+              "text": " owns certificate monitoring, reviewed by "
+            },
+            {
+              "type": "text",
+              "text": "Kwame Mensah"
+            },
+            {
+              "type": "text",
+              "text": "."
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "pageFile": "04-incident-review-inc-311.adf.json",
+    "adf": {
+      "type": "doc",
+      "version": 1,
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "text": "Vendor reply received from "
+            },
+            {
+              "type": "text",
+              "text": "support@example.com"
+            },
+            {
+              "type": "text",
+              "text": "; case closed."
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "pageFile": "13-release-3-2-sign-off.adf.json",
+    "adf": {
+      "type": "doc",
+      "version": 1,
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "text": "Signed off. "
+            },
+            {
+              "type": "text",
+              "text": "Jordan Rivers"
+            },
+            {
+              "type": "text",
+              "text": " confirmed all 142 tests passed; "
+            },
+            {
+              "type": "mention",
+              "attrs": {
+                "id": "712020:a1b2c3d4-0006-4000-8000-000000000006",
+                "text": "@Chris Walker"
+              }
+            },
+            {
+              "type": "text",
+              "text": " to tag the release."
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "pageFile": "13-release-3-2-sign-off.adf.json",
+    "adf": {
+      "type": "doc",
+      "version": 1,
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "text": "Is "
+            },
+            {
+              "type": "text",
+              "text": "Jordan"
+            },
+            {
+              "type": "text",
+              "text": " free for the hotfix window on 2026-12-09?"
+            }
+          ]
+        }
+      ]
+    }
+  }
+]

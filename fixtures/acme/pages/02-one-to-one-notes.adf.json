@@ -1,0 +1,202 @@
+{
+  "type": "doc",
+  "version": 1,
+  "content": [
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 1
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "1:1 notes: "
+        },
+        {
+          "type": "text",
+          "text": "Jordan Rivers"
+        },
+        {
+          "type": "text",
+          "text": " / "
+        },
+        {
+          "type": "text",
+          "text": "Sam Patel"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "text": "Running notes, newest at the bottom. Private to the two of us."
+        }
+      ]
+    },
+    {
+      "type": "bulletList",
+      "content": [
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "7 Oct: Welcome check-in. "
+                },
+                {
+                  "type": "text",
+                  "text": "Jordan"
+                },
+                {
+                  "type": "text",
+                  "text": " is settling in; laptop and VPN sorted. Agreed to shadow "
+                },
+                {
+                  "type": "text",
+                  "text": "Megan Doherty"
+                },
+                {
+                  "type": "text",
+                  "text": " on the release train."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "21 Oct: "
+                },
+                {
+                  "type": "text",
+                  "text": "Jordan"
+                },
+                {
+                  "type": "text",
+                  "text": " to draft the regression plan for Sprint 42. "
+                },
+                {
+                  "type": "text",
+                  "text": "Sam"
+                },
+                {
+                  "type": "text",
+                  "text": " to book time with "
+                },
+                {
+                  "type": "text",
+                  "text": "Kwame Mensah"
+                },
+                {
+                  "type": "text",
+                  "text": " on the on-call rota."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "14 Nov: "
+                },
+                {
+                  "type": "text",
+                  "text": "Jordan"
+                },
+                {
+                  "type": "text",
+                  "text": " pushed back hard in planning; "
+                },
+                {
+                  "type": "text",
+                  "text": "Sam"
+                },
+                {
+                  "type": "text",
+                  "text": " to follow up on attitude."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "28 Nov: Regression plan approved. "
+                },
+                {
+                  "type": "text",
+                  "text": "Jordan Rivers"
+                },
+                {
+                  "type": "text",
+                  "text": " asked about moving to the QA Lead title; "
+                },
+                {
+                  "type": "text",
+                  "text": "Sam"
+                },
+                {
+                  "type": "text",
+                  "text": " to raise it with "
+                },
+                {
+                  "type": "text",
+                  "text": "Helen Marsh"
+                },
+                {
+                  "type": "text",
+                  "text": "."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "12 Dec: Good progress on the certificate monitoring follow-ups. "
+                },
+                {
+                  "type": "text",
+                  "text": "Jordan"
+                },
+                {
+                  "type": "text",
+                  "text": " wants to present at the next guild meeting."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "type": "doc",
+  "version": 1,
+  "content": [
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 1
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Reference request: "
+        },
+        {
+          "type": "text",
+          "text": "Jordan Rivers"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "text": "A reference for "
+        },
+        {
+          "type": "text",
+          "text": "Jordan Rivers"
+        },
+        {
+          "type": "text",
+          "text": " was requested by "
+        },
+        {
+          "type": "text",
+          "text": "Gareth Pryce"
+        },
+        {
+          "type": "text",
+          "text": " of Brightwell Logistics ("
+        },
+        {
+          "type": "text",
+          "text": "gareth.pryce@example.com"
+        },
+        {
+          "type": "text",
+          "text": ", "
+        },
+        {
+          "type": "text",
+          "text": "07700 900231"
+        },
+        {
+          "type": "text",
+          "text": ")."
+        }
+      ]
+    },
+    {
+      "type": "panel",
+      "attrs": {
+        "panelType": "info"
+      },
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "text": "Confidential reference supplied in confidence by "
+            },
+            {
+              "type": "text",
+              "text": "Sam Patel"
+            },
+            {
+              "type": "text",
+              "text": ". Do not share the content with the person it concerns without checking with HR."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "text": "Draft reply sent 9 Dec. HR cc: "
+        },
+        {
+          "type": "text",
+          "text": "Siobhan Byrne"
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ]
+    }
+  ]
+}
